@@ -1,0 +1,28 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Me he ayudado de la IA para hacer este paso que no comprendía demasiado bien!
+# Enlaces de entornos virtuales (¡EL MÁS IMPORTANTE!)
+.venv/
+venv/
+ENV/
+env/
+tonivenv
+
+# Archivos temporales de Python (Caché)
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Carpetas de configuración de editores de código
+.vscode/
+.idea/
+.DS_Store
+
+# Datos procesados u outputs (Opcional pero recomendado por tus instrucciones)
+# Tus instrucciones dicen que data/processed/ no se suele subir (commitear)
+data/processed/*
+!data/processed/.gitkeep
+
+# Archivos de cuadernos temporales
+.ipynb_checkpoints/
