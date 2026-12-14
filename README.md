@@ -1,4 +1,3 @@
-## Plantilla de README
 
 ### 1) Objetivo
 - El objetivo de este proyecto es realizar un Análisis Exploratorio de Datos (EDA) reproducible sobre un conjunto de datos de atletas para entender cómo influyen factores diarios (como las horas de sueño, el consumo de cafeína, el estrés y el tipo de entrenamiento) en la capacidad de recuperación final (`Recovery_Score`) y en sus variables biométricas (ritmo cardíaco en reposo y HRV).
